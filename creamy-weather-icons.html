@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creamy Weather Icons - 奶油风格3D天气图标</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow: hidden;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+        }
+        
+        .icon-category {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .price-card {
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+        
+        .price-card:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-purple-50 to-blue-50">
+    <!-- 主容器 - 固定高度100vh -->
+    <div class="h-screen w-screen flex flex-col">
+        
+        <!-- 顶部导航栏 -->
+        <header class="bg-white shadow-sm px-8 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <img src="https://unpkg.com/lucide-static@latest/icons/cloud-sun.svg" alt="Logo" class="w-10 h-10 text-purple-600">
+                <div>
+                    <h1 class="text-2xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
+                        Creamy Weather Icons
+                    </h1>
+                    <p class="text-xs text-gray-500">奶油风格3D天气图标</p>
+                </div>
+            </div>
+            <nav class="flex items-center space-x-6">
+                <a href="#features" class="text-gray-600 hover:text-purple-600 text-sm font-medium">功能</a>
+                <a href="#pricing" class="text-gray-600 hover:text-purple-600 text-sm font-medium">定价</a>
+                <button class="bg-gradient-to-r from-purple-600 to-blue-600 text-white px-6 py-2 rounded-full text-sm font-semibold hover:shadow-lg transition">
+                    立即获取
+                </button>
+            </nav>
+        </header>
+
+        <!-- 主内容区域 -->
+        <main class="flex-1 overflow-hidden">
+            <div class="h-full grid grid-cols-2 gap-0">
+                
+                <!-- 左侧：产品介绍和图标类别 -->
+                <div class="h-full flex flex-col p-8 bg-gradient-to-br from-purple-500 to-blue-600 text-white">
+                    
+                    <!-- 产品介绍 -->
+                    <div class="mb-6">
+                        <h2 class="text-4xl font-bold mb-4">柔和奶油色调<br/>3D立体天气图标</h2>
+                        <p class="text-lg opacity-90 mb-6">
+                            为设计师和开发者提供高质量的天气相关图标素材<br/>
+                            独特的温暖质感和现代简约风格，让您的应用界面更具吸引力
+                        </p>
+                        
+                        <!-- 核心特性 -->
+                        <div class="grid grid-cols-2 gap-3 mb-6">
+                            <div class="flex items-center space-x-2">
+                                <img src="https://unpkg.com/lucide-static@latest/icons/check-circle.svg" alt="check" class="w-5 h-5">
+                                <span class="text-sm">35个精美图标</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <img src="https://unpkg.com/lucide-static@latest/icons/check-circle.svg" alt="check" class="w-5 h-5">
+                                <span class="text-sm">多尺寸支持</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <img src="https://unpkg.com/lucide-static@latest/icons/check-circle.svg" alt="check" class="w-5 h-5">
+                                <span class="text-sm">Figma源文件</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <img src="https://unpkg.com/lucide-static@latest/icons/check-circle.svg" alt="check" class="w-5 h-5">
+                                <span class="text-sm">商业授权</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 图标类别展示 -->
+                    <div class="flex-1 overflow-y-auto">
+                        <h3 class="text-xl font-bold mb-4">图标类别 (35个)</h3>
+                        <div class="grid grid-cols-2 gap-3">
+                            
+                            <!-- 基础天气 -->
+                            <div class="icon-category rounded-xl p-4 border border-white/20">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <img src="https://unpkg.com/lucide-static@latest/icons/sun.svg" alt="sun" class="w-6 h-6">
+                                    <h4 class="font-semibold">基础天气</h4>
+                                </div>
+                                <p class="text-xs opacity-80">晴天、月亮星空、多云<br/>晴间多云、夜间多云<br/>阴天、闪电</p>
+                                <span class="inline-block mt-2 text-xs bg-white/20 px-2 py-1 rounded">7个图标</span>
+                            </div>
+
+                            <!-- 降水天气 -->
+                            <div class="icon-category rounded-xl p-4 border border-white/20">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <img src="https://unpkg.com/lucide-static@latest/icons/cloud-rain.svg" alt="rain" class="w-6 h-6">
+                                    <h4 class="font-semibold">降水天气</h4>
+                                </div>
+                                <p class="text-xs opacity-80">潮湿、小雨、中雨<br/>大雨、暴雨<br/>大暴雨、雷暴</p>
+                                <span class="inline-block mt-2 text-xs bg-white/20 px-2 py-1 rounded">7个图标</span>
+                            </div>
+
+                            <!-- 特殊天气 -->
+                            <div class="icon-category rounded-xl p-4 border border-white/20">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <img src="https://unpkg.com/lucide-static@latest/icons/wind.svg" alt="wind" class="w-6 h-6">
+                                    <h4 class="font-semibold">特殊天气</h4>
+                                </div>
+                                <p class="text-xs opacity-80">雾、冰雹、台风<br/>大风、暴风雪<br/>霜冻</p>
+                                <span class="inline-block mt-2 text-xs bg-white/20 px-2 py-1 rounded">6个图标</span>
+                            </div>
+
+                            <!-- 降雪天气 -->
+                            <div class="icon-category rounded-xl p-4 border border-white/20">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <img src="https://unpkg.com/lucide-static@latest/icons/snowflake.svg" alt="snow" class="w-6 h-6">
+                                    <h4 class="font-semibold">降雪天气</h4>
+                                </div>
+                                <p class="text-xs opacity-80">小雪、中雪、大雪<br/>暴雪、大暴雪<br/>雪</p>
+                                <span class="inline-block mt-2 text-xs bg-white/20 px-2 py-1 rounded">6个图标</span>
+                            </div>
+
+                            <!-- 天文现象 -->
+                            <div class="icon-category rounded-xl p-4 border border-white/20">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <img src="https://unpkg.com/lucide-static@latest/icons/sunrise.svg" alt="sunrise" class="w-6 h-6">
+                                    <h4 class="font-semibold">天文现象</h4>
+                                </div>
+                                <p class="text-xs opacity-80">日出、日落、满月<br/>夜间多云、彩虹<br/>闪烁</p>
+                                <span class="inline-block mt-2 text-xs bg-white/20 px-2 py-1 rounded">6个图标</span>
+                            </div>
+
+                            <!-- 温度指标 -->
+                            <div class="icon-category rounded-xl p-4 border border-white/20">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <img src="https://unpkg.com/lucide-static@latest/icons/thermometer.svg" alt="temp" class="w-6 h-6">
+                                    <h4 class="font-semibold">温度指标</h4>
+                                </div>
+                                <p class="text-xs opacity-80">低温、高温</p>
+                                <span class="inline-block mt-2 text-xs bg-white/20 px-2 py-1 rounded">2个图标</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右侧：定价和功能对比 -->
+                <div class="h-full flex flex-col p-8 overflow-y-auto">
+                    
+                    <!-- 产品预览图 -->
+                    <div class="mb-6 rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1561553873-e8491a564fd0?w=800&h=300&fit=crop" 
+                             alt="Weather Icons Preview" 
+                             class="w-full h-48 object-cover">
+                    </div>
+
+                    <!-- 定价方案 -->
+                    <div class="flex-1">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">选择您的方案</h3>
+                        
+                        <div class="grid grid-cols-2 gap-6 mb-6">
+                            
+                            <!-- 基础版 -->
+                            <div class="price-card bg-white rounded-2xl p-6 border-2 border-gray-200 shadow-lg">
+                                <div class="flex items-center justify-between mb-4">
+                                    <h4 class="text-xl font-bold text-gray-800">基础版</h4>
+                                    <img src="https://unpkg.com/lucide-static@latest/icons/package.svg" alt="package" class="w-8 h-8 text-gray-400">
+                                </div>
+                                
+                                <div class="mb-6">
+                                    <span class="text-4xl font-bold text-gray-800">免费</span>
+                                </div>
+
+                                <ul class="space-y-3 mb-6">
+                                    <li class="flex items-start space-x-2 text-sm">
+                                        <img src="https://unpkg.com/lucide-static@latest/icons/check.svg" alt="check" class="w-5 h-5 text-green-500 flex-shrink-0">
+                                        <span class="text-gray-600">35个天气图标</span>
+                                    </li>
+                                    <li class="flex items-start space-x-2 text-sm">
+                                        <img src="https://unpkg.com/lucide-static@latest/icons/check.svg" alt="check" class="w-5 h-5 text-green-500 flex-shrink-0">
+                                        <span class="text-gray-600">PNG格式 (128x128px)</span>
+                                    </li>
+                                    <li class="flex items-start space-x-2 text-sm">
+                                        <img src="https://unpkg.com/lucide-static@latest/icons/check.svg" alt="check" class="w-5 h-5 text-green-500 flex-shrink-0">
+                                        <span class="text-gray-600">个人项目使用</span>
+                                    </li>
+                                    <li class="flex items-start space-x-2 text-sm">
+                                        <img src="https://unpkg.com/lucide-static@latest/icons/check.svg" alt="check" class="w-5 h-5 text-green-500 flex-shrink-0">
+                                        <span class="text-gray-600">基础邮件支持</span>
+                                    </li>
+                                    <li class="flex items-start space-x-2 text-sm">
+                                        <img src="https://unpkg.com/lucide-static@latest/icons/x.svg" alt="x" class="w-5 h-5 text-gray-300 flex-shrink-0">
+                                        <span class="text-gray-400">需要署名</span>
+                                    </li>
+                                </ul>
+
+                                <button class="w-full bg-gray-100 text-gray-700 py-3 rounded-lg font-semibold hover:bg-gray-200 transition">
+                                    免费下载
+                                </button>
+                            </div>
+
+                            <!-- 专业版 -->
+                            <div class="price-card bg-gradient-to-br from-purple-600 to-blue-600 rounded-2xl p-6 shadow-2xl relative">
+                                <div class="absolute top-4 right-4 bg-yellow-400 text-yellow-900 px-3 py-1 rounded-full text-xs font-bold">
+                                    推荐
+                                </div>
+                                
+                                <div class="flex items-center justify-between mb-4">
+                                    <h4 class="text-xl font-bold text-white">专业版</h4>
+                                    <img src="https://unpkg.com/lucide-static@latest/icons/star.svg" alt="star" class="w-8 h-8 text-yellow-400">
+                                </div>
+                                
+                                <div class="mb-6">
+                                    <span class="text-4xl font-bold text-white">$19</span>
+                                    <span class="text-white/80 text-sm ml-2">一次性付费</span>
+                                </div>
+
+                                <ul class="space-y-3 mb-6">
+                                    <li class="flex items-start space-x-2 text-sm">
+                                        <img src="https://unpkg.com/lucide-static@latest/icons/check.svg" alt="check" class="w-5 h-5 text-green-300 flex-shrink-0">
+                                        <span class="text-white">所有基础版功能</span>
+                                    </li>
+                                    <li class="flex items-start space-x-2 text-sm">
+                                        <img src="https://unpkg.com/lucide-static@latest/icons/check.svg" alt="check" class="w-5 h-5 text-green-300 flex-shrink-0">
+                                        <span class="text-white">多尺寸 (128/256/512px)</span>
+                                    </li>
+                                    <li class="flex items-start space-x-2 text-sm">
+                                        <img src="https://unpkg.com/lucide-static@latest/icons/check.svg" alt="check" class="w-5 h-5 text-green-300 flex-shrink-0">
+                                        <span class="text-white">Figma源文件</span>
+                                    </li>
+                                    <li class="flex items-start space-x-2 text-sm">
+                                        <img src="https://unpkg.com/lucide-static@latest/icons/check.svg" alt="check" class="w-5 h-5 text-green-300 flex-shrink-0">
+                                        <span class="text-white">商业授权许可</span>
+                                    </li>
+                                    <li class="flex items-start space-x-2 text-sm">
+                                        <img src="https://unpkg.com/lucide-static@latest/icons/check.svg" alt="check" class="w-5 h-5 text-green-300 flex-shrink-0">
+                                        <span class="text-white">终身更新</span>
+                                    </li>
+                                    <li class="flex items-start space-x-2 text-sm">
+                                        <img src="https://unpkg.com/lucide-static@latest/icons/check.svg" alt="check" class="w-5 h-5 text-green-300 flex-shrink-0">
+                                        <span class="text-white">优先支持</span>
+                                    </li>
+                                </ul>
+
+                                <button class="w-full bg-white text-purple-600 py-3 rounded-lg font-semibold hover:shadow-xl transition">
+                                    立即购买
+                                </button>
+                            </div>
+
+                        </div>
+
+                        <!-- 底部信息 -->
+                        <div class="grid grid-cols-3 gap-4 mt-6">
+                            <div class="bg-white rounded-xl p-4 text-center shadow">
+                                <img src="https://unpkg.com/lucide-static@latest/icons/download.svg" alt="download" class="w-8 h-8 mx-auto mb-2 text-purple-600">
+                                <p class="text-xs text-gray-600">即时下载</p>
+                            </div>
+                            <div class="bg-white rounded-xl p-4 text-center shadow">
+                                <img src="https://unpkg.com/lucide-static@latest/icons/shield-check.svg" alt="shield" class="w-8 h-8 mx-auto mb-2 text-purple-600">
+                                <p class="text-xs text-gray-600">商业授权</p>
+                            </div>
+                            <div class="bg-white rounded-xl p-4 text-center shadow">
+                                <img src="https://unpkg.com/lucide-static@latest/icons/refresh-cw.svg" alt="update" class="w-8 h-8 mx-auto mb-2 text-purple-600">
+                                <p class="text-xs text-gray-600">终身更新</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <!-- 底部信息栏 -->
+        <footer class="bg-gray-800 text-white px-8 py-3 flex items-center justify-between">
+            <div class="flex items-center space-x-6 text-sm">
+                <div class="flex items-center space-x-2">
+                    <img src="https://unpkg.com/lucide-static@latest/icons/mail.svg" alt="mail" class="w-4 h-4">
+                    <span>support@creamyweather.com</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <img src="https://unpkg.com/lucide-static@latest/icons/file-text.svg" alt="docs" class="w-4 h-4">
+                    <span>使用文档</span>
+                </div>
+            </div>
+            <div class="text-sm text-gray-400">
+                © 2025 Creamy Weather Icons. All rights reserved.
+            </div>
+        </footer>
+
+    </div>
+</body>
+</html>
+
